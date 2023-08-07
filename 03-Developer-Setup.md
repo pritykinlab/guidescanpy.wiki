@@ -50,6 +50,8 @@ Set the following environment variables:
 - `CELERY_BROKER`: The broker in Celery, commonly as redis://localhost
 - `POSTGRES_DB`, `POSTGRES_HOST`, `POSTGRES_PASSWORD`, `POSTGRES_USER`: Configure them according to the parameters listed in [Generating Data](02-generating-data#set-environment-variables).
 
+## Run Unit Tests
+This step is crucial to see if guidescanpy is working correctly.
 
   
 ## Run the Project
