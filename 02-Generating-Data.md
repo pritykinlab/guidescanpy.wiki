@@ -1,22 +1,23 @@
-Reasons you want to read this tutorial - 
-- You failed in generating data in Docker, or
-- You are a developer for this project
-
- Otherwise, follow the instruction in [Running Guidescan in Docker](01-running-guidescan-in-docker).
-
 Snakemake workflow is used to initialize databases and generate required data for this project. Conda is used to automatically create software environments for rules. 
 
   
 Here is a DAG for the workflow:  
 ![Snakemake DAG](https://github.com/pritykinlab/guidescanpy/blob/main/docker/snakemake/rulegraph.png)  
 
-### Set environment variables
+## Why You Need to Read this Tutorial
+
+- Previous attempts to generate data in Docker were unsuccessful, or
+- You are an actively engaged developer in this project.
+
+If neither of these conditions applies, please proceed by following the guidelines outlined in the section [Running Guidescan in Docker](01-running-guidescan-in-docker).
+
+## Set environment variables
 - `POSTGRES_DB`: The name of the postgres database. The default is `guidescan`.  
 - `POSTGRES_HOST`: The database host. The default is `localhost`.  
 - `POSTGRES_USER`:  The username for the database. The default is `scott`.  
 - `POSTGRES_PASSWORD`: The password for the database user. The default is `tiger`.  
   
-### Run Snakemake workflow
+## Run Snakemake workflow
 
 Navigate to the `docker/snakemake` folder. 
 
@@ -37,7 +38,7 @@ Navigate to the `docker/snakemake` folder.
 	```
 **Note:** For development and testing purposes, we only require the `sacCer3/cas9` database to be generated.
 	
-### Data File Structure
+## Data File Structure
 
 After running the workflow with `--config organisms=[\"sacCer3\"]`, the output data folder should have the following structure:
 
