@@ -2,7 +2,7 @@ Reasons you want to read this tutorial -
 - You failed in generating data in Docker, or
 - You are a developer for this project
 
- Otherwise, follow the instruction in [Running Guidescan in Docker](running-guidescan-in-docker).
+ Otherwise, follow the instruction in [Running Guidescan in Docker](01-running-guidescan-in-docker).
 
 Snakemake workflow is used to initialize databases and generate required data for this project. Conda is used to automatically create software environments for rules. 
 
