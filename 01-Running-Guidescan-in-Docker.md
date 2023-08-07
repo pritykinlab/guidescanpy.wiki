@@ -1,5 +1,22 @@
+This repository contains a Docker Compose configuration for running the Guidescan application, which consists of various interconnected services. Docker Compose makes it easy to set up and manage these services as a single unit, providing a consistent and isolated environment for running the application.
+
+## Prerequisites
+- [Docker](https://docs.docker.com/engine/install/)
+
 ## Preparation
 
+### Clone this repository
+```
+git clone https://github.com/pritykinlab/guidescanpy.git
+```
+
+### Navigate to the docker folder
+```
+cd path-to-guidescanpy/docker
+```
+
+
+### Configuration
 The .env file in this folder contains variables that are substituted in docker-compose.yml and made available to
 the running container. At a minimum, the following POSTGRES variables are needed to make things work.
 
@@ -57,7 +74,7 @@ This is the volume where the contents of the relational Postgres database for `g
 
 ## Generating guidescan data
 
-Run `docker-compose up --build --abort-on-container-exit guidescan_snakemake`.
+Run `docker-compose up --build --abort-on-container-exit guidescan_snakemake`. If this part fails, you can generate data manually by [these steps](02-generating-data).
 
 ## Running Guidescan
 
