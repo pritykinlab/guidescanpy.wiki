@@ -11,6 +11,10 @@ Here is a DAG for the workflow:
 
 If neither of these conditions applies, please proceed by following the guidelines outlined in the section [Running Guidescan in Docker](01-running-guidescan-in-docker).
 
+## Prerequisites  
+- [Conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) (miniconda or anaconda)  
+- [Snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
+
 ## Set environment variables
 - `POSTGRES_DB`: The name of the postgres database. The default is `guidescan`.  
 - `POSTGRES_HOST`: The database host. The default is `localhost`.  
