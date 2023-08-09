@@ -33,7 +33,7 @@ pip install git+https://github.com/pritykinlab/guidescanpy.git#egg=guidescanpy[w
 ## Data Generation
 Navigate to the `docker/snakemake` folder and run 
 ```
-snakemake --cores 1 --use-conda --config organisms=[\"sacCer3\"] enzymes=[\"cas9\"]
+snakemake --cores 1 --use-conda --config max-kmers=1000 organisms=[\"sacCer3\"] enzymes=[\"cas9\"]
 ```
 This will generate the database for `sacCer3/cas9`, which is enough for development usage. 
 For full databases generation, refer to [this section](#02-generating-data).
