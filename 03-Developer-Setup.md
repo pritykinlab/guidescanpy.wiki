@@ -25,10 +25,17 @@ To run Guidescan locally, make sure you have the following prerequisites install
 	```
 
 ## Installation
-Install the package and add optional dependencies from source
-```
-pip install git+https://github.com/pritykinlab/guidescanpy.git#egg=guidescanpy[web,dev]
-```
+
+
+1. Clone the repository and enter it:
+   ```
+   git clone https://github.com/pritykinlab/guidescanpy.git
+   ```
+
+2. Install the package in editable mode and any optional dependencies:
+   ```
+   pip install -e .[web,dev]
+   ```
 
 ## Data Generation
 Navigate to the `docker/snakemake` folder and run 
