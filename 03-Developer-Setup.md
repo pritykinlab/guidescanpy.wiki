@@ -38,6 +38,17 @@ To run Guidescan locally, make sure you have the following prerequisites install
    pip install -e .[web,dev]
    ```
 
+## Install PostgreSQL and set environment variables for database connection
+
+Install [PostgreSQL](https://www.postgresql.org/download/) for your platform and create an empty database which will hold all `guidescanpy` related tables. Make a note of the db name, username and password for this database.
+
+Once the DB is created, set the following 4 environment variables accordingly.
+
+- `POSTGRES_DB`: The name of the postgres database. 
+- `POSTGRES_HOST`: The database host. This will be `localhost` if you installed PostgreSQL locally.  
+- `POSTGRES_USER`:  The username for the database. 
+- `POSTGRES_PASSWORD`: The password for the database user.
+
 ## Data Generation
 Navigate to the `docker/snakemake` folder and run 
 ```
@@ -49,14 +60,11 @@ For full databases generation, refer to [this section](#02-generating-data).
 
 ## Configuration  
 
-**Environment Variables**
-
-Set the following environment variables:
-- `BAM_PATH`: Path to the bam files, commonly as  `path-to-guidescanpy/docker/snakemake/data/databases`
-- `INDEX_PATH`: Path to the indices file, commonly as `path-to--guidescanpy/docker/snakemake/data/indices`
-- `CELERY_BACKEND`: The backend used to store the of asynchronous tasks executed by Celery workers, commonly as `redis://localhost`
-- `CELERY_BROKER`: The broker in Celery, commonly as redis://localhost
-- `POSTGRES_DB`, `POSTGRES_HOST`, `POSTGRES_PASSWORD`, `POSTGRES_USER`: Configure them according to the parameters listed in [Generating Data](02-generating-data#set-environment-variables).
+Set the remaining environment variables environment variables:
+- `BAM_PATH`: Path to the bam files (`<path_to_guidescanpy>/docker/snakemake/data/databases`).
+- `INDEX_PATH`: Path to the indices files (`<path_to_guidescanpy>/docker/snakemake/data/indices`).
+- `CELERY_BACKEND`: The "backend" used to store the results of tasks executed by Celery workers. If you installed Redis locally, this would be `redis://localhost`.
+- `CELERY_BROKER`: The "broker" used to store details about the jobs executed by Celery workers. If you installed Redis locally, this would be `redis://localhost`.
 
 ## Run Unit Tests
 
