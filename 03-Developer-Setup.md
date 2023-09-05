@@ -70,6 +70,7 @@ Set the remaining environment variables environment variables:
 
 This step is crucial to see if guidescanpy is working correctly.
 ```
+cd <path_to_guidescanpy>
 pytest
 ```
 
