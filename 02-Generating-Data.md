@@ -1,6 +1,5 @@
-Snakemake workflow is used to initialize databases and generate required data for this project. Conda is used to automatically create software environments for rules. 
+A [Snakemake](https://snakemake.readthedocs.io/en/stable/) workflow is used to initialize databases and generate required data for this project.
 
-  
 Here is a DAG for the workflow:  
 ![Snakemake DAG](https://github.com/pritykinlab/guidescanpy/blob/main/docker/snakemake/rulegraph.png)  
 
