@@ -91,7 +91,7 @@ guidescanpy web
 
 Unless you want to download and compile [guidescan](https://github.com/pritykinlab/guidescan-cli) (the command line utility for indexing and database generation) yourself, the easiest option is to install it from `bioconda`. The command that is likely to work for most platforms is:
 ```
-          conda install -c conda-forge -c bioconda guidescan
+conda install -c conda-forge -c bioconda guidescan
 ```
 
 Verify `guidescan` version by running `guidescan --version` on the command line. Read the [guidescan](https://github.com/pritykinlab/guidescan-cli) documentation on how to use the utility.
@@ -101,13 +101,13 @@ Verify `guidescan` version by running `guidescan --version` on the command line.
 
 - Make sure that `guidescanpy` is installed in developer mode as described above. **Start a new branch**.
 ```
-          cd <path_to_repo>
-          git checkout -b <your_awesome_branch_name>
+cd <path_to_guidescanpy>
+git checkout -b <your_awesome_branch_name>
 ```
 
 - Install the [pre-commit](https://pre-commit.com/) hook. This will allow you to identify style/formatting/coding issues every time you commit your code. Pre-commit automatically formats the files in your repository according to certain standards, and/or warns you if certain best practices are not followed.
 ```
-         pre-commit install
+pre-commit install
 ```
 
 - _Tweak/modify the code, make `guidescanpy` better!_ Send a PR towards the `main` branch.
