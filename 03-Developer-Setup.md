@@ -30,6 +30,7 @@ To run Guidescan locally, make sure you have the following prerequisites install
 1. Clone the repository and enter it:
    ```
    git clone https://github.com/pritykinlab/guidescanpy.git
+   cd guidescanpy
    ```
 
 2. Install the package in editable mode and any optional dependencies:
