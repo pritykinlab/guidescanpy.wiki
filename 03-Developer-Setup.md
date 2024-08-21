@@ -11,7 +11,7 @@ To run Guidescan locally, make sure you have the following prerequisites install
 
 1. Create a new conda environment named `guidescan` with Python version 3.10.
 	```
-	conda create --name guidescan python=3.10
+	conda create --name guidescan python=3.10 pip
 	```
 2. Activate the environment.
 	```
