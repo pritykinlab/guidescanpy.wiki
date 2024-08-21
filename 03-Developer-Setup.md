@@ -30,7 +30,7 @@ To run `guidescanpy` locally, make sure you have the following prerequisites ins
 
 2. Install the package in editable mode and any optional dependencies:
    ```
-   pip install -e .[web,dev]
+   pip install -e ".[web,dev]"
    ```
 
 ## Install PostgreSQL and set environment variables for database connection
