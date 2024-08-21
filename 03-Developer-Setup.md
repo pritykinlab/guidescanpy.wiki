@@ -19,11 +19,6 @@ To run `guidescanpy` locally, make sure you have the following prerequisites ins
 	``` 
 	The command prompt will change to indicate the new conda environment by prepending `(guidescan)`.
 
-3. When you are done with the development, deactivate the `guidescan` environment and return to `(base)` by the following command:
-	```
-	conda deactivate
-	```
-
 ## Installation
 
 
@@ -113,3 +108,10 @@ pre-commit install
 - _Tweak/modify the code, make `guidescanpy` better!_ Send a PR towards the `main` branch.
 
 Our CI will automatically run the `pre-commit` and `pytest` steps for PRs towards the protected branches, so running these steps on your local installation will prevent surprises for you later.
+
+---
+
+When you are done with the development, deactivate the `guidescan` environment and return to `(base)` by the following command:
+```
+conda deactivate
+```
