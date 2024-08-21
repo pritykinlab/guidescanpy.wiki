@@ -1,9 +1,9 @@
-To contribute to Guidescan, follow these guidelines to set up a local environment for running the application.
+To contribute to `guidescanpy`, follow these guidelines to set up a local environment for running the application.
 
 ## Prerequisites  
-To run Guidescan locally, make sure you have the following prerequisites installed:
+To run `guidescanpy` locally, make sure you have the following prerequisites installed:
   
-- [Conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) (miniconda or anaconda)  
+- [Conda](https://docs.anaconda.com/miniconda/miniconda-install/) (miniconda preferred)  
 - [PostgreSQL](https://www.postgresql.org/download/) 
 - [Redis](https://redis.io/docs/getting-started/installation/)   
 
