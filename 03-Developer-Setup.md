@@ -3,9 +3,7 @@ To contribute to `guidescanpy`, follow these guidelines to set up a local enviro
 ## Prerequisites  
 To run `guidescanpy` locally, make sure you have the following prerequisites installed:
   
-- [Conda](https://docs.anaconda.com/miniconda/miniconda-install/) (miniconda preferred)  
-- [PostgreSQL](https://www.postgresql.org/download/) 
-- [Redis](https://redis.io/docs/getting-started/installation/)   
+- [Conda](https://docs.anaconda.com/miniconda/miniconda-install/) (miniconda preferred) 
 
 ## Setting up Guidescan Environment
 
@@ -32,17 +30,6 @@ To run `guidescanpy` locally, make sure you have the following prerequisites ins
    ```
    pip install -e ".[web,dev]"
    ```
-
-## Install PostgreSQL and set environment variables for database connection
-
-Install [PostgreSQL](https://www.postgresql.org/download/) for your platform and create an empty database which will hold all `guidescanpy` related tables. Make a note of the db name, username and password for this database.
-
-Once the DB is created, set the following 4 environment variables accordingly.
-
-- `POSTGRES_DB`: The name of the postgres database. 
-- `POSTGRES_HOST`: The database host. This will be `localhost` if you installed PostgreSQL locally.  
-- `POSTGRES_USER`:  The username for the database. 
-- `POSTGRES_PASSWORD`: The password for the database user.
 
 ## Data Generation
 Navigate to the `docker/snakemake` folder and run 
