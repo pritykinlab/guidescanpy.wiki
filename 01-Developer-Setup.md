@@ -58,7 +58,7 @@
     cd docker/snakemake
     snakemake -F --cores 1 --use-conda --config enzymes="[\"cas9\"]" organisms="[\"sacCer3\"]"
 
-  This step will use all the CPU cores on your machine, and **will likely take an hour or more**. For other organisms, including `hg38`, it will take substantially more time. If you're impatient, you can download pre-generated BAM and index files from our website. See [this link]() to see how.
+  This step will use all the CPU cores on your machine, and **will likely take an hour or more**. For other organisms, including `hg38`, it will take substantially more time. If you're impatient, you can download pre-generated BAM and index files from our website. See [this link](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#downloading-pre-generated-data) to see how.
 
 However you choose to generate the data, you will need to set two environment variables, which tell `guidescanpy` the location of the BAM files and index files. These are `GUIDESCAN_BAM_PATH` and `GUIDESCAN_INDEX_PATH` respectively.
 
