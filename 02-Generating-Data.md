@@ -1,24 +1,7 @@
 A [Snakemake](https://snakemake.readthedocs.io/en/stable/) workflow is used to initialize databases and generate required data for this project.
 
 Here is a DAG for the workflow:  
-![Snakemake DAG](https://github.com/pritykinlab/guidescanpy/blob/main/docker/snakemake/rulegraph.png)  
-
-## Why You Need to Read this Tutorial
-
-- Previous attempts to generate data in Docker were unsuccessful, or
-- You are an actively engaged developer in this project.
-
-If neither of these conditions applies, please proceed by following the guidelines outlined in the section [Running Guidescan in Docker](01-running-guidescan-in-docker).
-
-## Prerequisites  
-- [Conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) (miniconda or anaconda)  
-- [Snakemake](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html)
-
-## Set environment variables
-- `POSTGRES_DB`: The name of the postgres database. The default is `guidescan`.  
-- `POSTGRES_HOST`: The database host. The default is `localhost`.  
-- `POSTGRES_USER`:  The username for the database. The default is `scott`.  
-- `POSTGRES_PASSWORD`: The password for the database user. The default is `tiger`.  
+![Snakemake DAG](https://github.com/pritykinlab/guidescanpy/blob/main/docker/snakemake/rulegraph.png)   
   
 ## Run Snakemake workflow
 
@@ -28,7 +11,7 @@ Navigate to the `docker/snakemake` folder.
 	```
 	snakemake --cores 1 --use-conda
 	```
-	Running this command will generate `bam` files for all available organisms and enzymes listed in [`config.json`](https://github.com/pritykinlab/guidescanpy/blob/main/docker/snakemake/config.json). Keep in mind that this process may be time and resource-intensive due to the large amount of data involved.
+	Running this command will generate `bam` files for all available organisms and enzymes listed in [`config.json`](https://github.com/pritykinlab/guidescanpy/blob/main/docker/snakemake/config.json). Keep in mind that this process will be time and resource-intensive due to the large amount of data involved (it can take days!).
 	
 - Alternatively, users can customize the databases using the `--config` flag. You can specify the desired `organisms`, `enzymes`, and `max_kmers` to generate partial databases:
 	- `max_kmers (int)`: Defines the number of kmers to generate. The default is `inf`.
