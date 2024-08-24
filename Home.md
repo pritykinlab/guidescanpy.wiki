@@ -2,9 +2,9 @@
 
 - [Developer Setup](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup)
   - [Prerequisites](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#prerequisites)
-  - [Installation](https://github.com/pritykinlab/guidescanpy/wiki/03-Developer-Setup#installation)
+  - [Installation](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#installation)
   - [Generate sample data](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#generate-sample-data)
-  - [Running the web application](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#running-the-web-application)
+  - [Running the web application](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#run-the-web-application)
   - [Contributing to guidescanpy](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#contributing-to-guidescanpy)
 
 - [Generating Data](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data)
