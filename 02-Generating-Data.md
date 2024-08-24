@@ -85,7 +85,7 @@ guidescan download --type index --item sacCer3
 
 ### Folder Structure
 
-After downloading/unzipping the required files, you will want to arrange them in the following folder structure:
+After downloading/unzipping the required files, you will want to rename files and arrange them in the following folder structure:
 
 ```
 .
@@ -98,4 +98,4 @@ After downloading/unzipping the required files, you will want to arrange them in
     └── sacCer3.index.reverse
 ```
 
-In this case, set `GUIDESCAN_BAM_PATH` to the absolute path to the `databases` folder, and `GUIDESCAN_INDEX_PATH` to the absolute path to the `indices` folder.
+In particular, BAM files should be named `<organism>.bam.sorted` and arranged by `<enzyme>` folder. Index files should be named `<organism>.index.<extension>`. In the case shown above, set `GUIDESCAN_BAM_PATH` to the absolute path to the `databases` folder, and `GUIDESCAN_INDEX_PATH` to the absolute path to the `indices` folder.
