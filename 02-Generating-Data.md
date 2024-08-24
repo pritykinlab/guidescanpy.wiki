@@ -1,6 +1,7 @@
-A [Snakemake](https://snakemake.readthedocs.io/en/stable/) workflow is used to initialize databases and generate required data for this project.
+> For development and testing purposes, the `sacCer3` organism is sufficient, since this is the smallest database/index to download or generate. This document thus deals with only `sacCer3 as an example.
 
-Here is a DAG for the workflow:  
+A [Snakemake](https://snakemake.readthedocs.io/en/stable/) workflow is used to initialize databases and generate required data for this project. These are the steps run in the workflow:  
+
 ![Snakemake DAG](https://github.com/pritykinlab/guidescanpy/blob/main/docker/snakemake/rulegraph.png)   
   
 ## Run Snakemake workflow
@@ -22,11 +23,10 @@ Navigate to the `docker/snakemake` folder.
 	```
 	snakemake --cores 1 --use-conda --config max_kmers=1000 organisms=[\"sacCer3\"] enzymes=[\"cas9\"]
 	```
-**Note:** For development and testing purposes, we only require the `sacCer3/cas9` database to be generated.
 	
-## Data File Structure
+### Folder Structure
 
-After running the workflow with `--config organisms=[\"sacCer3\"]`, the output data folder should have the following structure:
+After running the workflow with `--config organisms=[\"sacCer3\"]`, the output data folder will have the following structure. In this case, set `GUIDESCAN_BAM_PATH` to the absolute path to the `databases` folder, and `GUIDESCAN_INDEX_PATH` to the absolute path to the `indices` folder.
 
 	├── databases
 	│   ├── cas9
@@ -59,4 +59,43 @@ After running the workflow with `--config organisms=[\"sacCer3\"]`, the output d
 	    ├── sacCer3.fna.forward.dna
 	    ├── sacCer3.fna.reverse.dna
 	    └── sacCer3.gtf.gz
-The `.bam.sorted` files are the databases the backend is using.
+
+## Downloading pre-generated data
+
+As an alternative to generating data, you can use `guidescan download` to download data directly from our website.
+
+- To see what is available to download
+
+```
+guidescan download --type database --show item
+guidescan download --type index --show item
+```
+
+- To download BAM file for a particular organism/enzyme combination:
+
+```
+guidescan download --type database --item sacCer3_cas9
+```
+
+- To download index files for a particular organism:
+
+```
+guidescan download --type index --item sacCer3
+```
+
+### Folder Structure
+
+After downloading/unzipping the required files, you will want to arrange them in the following folder structure:
+
+```
+.
+├── databases
+│   └── cas9
+│       └── sacCer3.bam.sorted
+└── indices
+    ├── sacCer3.index.forward
+    ├── sacCer3.index.gs
+    └── sacCer3.index.reverse
+```
+
+In this case, set `GUIDESCAN_BAM_PATH` to the absolute path to the `databases` folder, and `GUIDESCAN_INDEX_PATH` to the absolute path to the `indices` folder.
