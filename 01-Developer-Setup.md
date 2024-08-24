@@ -22,7 +22,7 @@
 
 4. Install the package in editable mode and any optional dependencies:
    ```
-   pip install -e ".[web,dev]"
+   pip install -e ".[dev]"
    ```
 
 5. Install `guidescan`
