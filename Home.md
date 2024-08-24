@@ -8,12 +8,10 @@
 	- [Contributing to guidescanpy](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#contributing-to-guidescanpy)
 
 - [Generating Data](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data)
-	- [Why You Need to Read this Tutorial](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#why-you-need-to-read-this-tutorial)
-	- [Setting Environment Variables](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#setting-environment-variables)
-	- [Run Snakemake Workflow](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#run-snakemake-workflow)
-	- [Data File Structure](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#data-file-structure)
+  	- [Run Snakemake workflow](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#run-snakemake-workflow)
+        - [Downloading pre-generated data](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#downloading-pre-generated-data)
 
-- [Running Guidescan in Docker](https://github.com/pritykinlab/guidescanpy/wiki/01-Running-Guidescan-in-Docker)
+- [Running Guidescan in Docker](https://github.com/pritykinlab/guidescanpy/wiki/03-Running-Guidescan-in-Docker)
   	- [Prerequisites](https://github.com/pritykinlab/guidescanpy/wiki/01-Running-Guidescan-in-Docker#prerequisites)
 	- [Preparation](https://github.com/pritykinlab/guidescanpy/wiki/01-Running-Guidescan-in-Docker#preparation)
 	- [Generating Guidescan Data](https://github.com/pritykinlab/guidescanpy/wiki/01-Running-Guidescan-in-Docker#generating-guidescan-data)
