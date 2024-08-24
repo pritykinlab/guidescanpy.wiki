@@ -99,6 +99,8 @@ The [guidescan.com](https://guidescan.com) website is made up of two parts - a [
     conda activate guidescan
     guidescan web
 
+Note the link in the terminal when you run `guidescan web` (typically `http://127.0.0.1:5001`). This is the link you will use to open up the browser. *If you see an error (404) in the browser, append a `/py` to the address bar.*
+
 Keep both terminals active while you're interacting with the web application. If you generated/downloaded data only for `sacCer3`, you will obviously only be able to run queries for that organism.
 
 ## Contributing to `guidescanpy`
