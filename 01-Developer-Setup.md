@@ -27,7 +27,7 @@
 
 5. Install `guidescan`
 
-   The core `guidescan` program is needed for indexing genomes and creating new databases, and it is sufficient that the binary be accessible in the activated `conda` environment. Unless you want to download and compile [guidescan](https://github.com/pritykinlab/guidescan-cli) (the command line utility for indexing and database generation) yourself, the easiest option is to install it from `bioconda`. The command that is likely to work for most platforms is:
+   The core [guidescan](https://github.com/pritykinlab/guidescan-cli) program is needed for indexing genomes and creating new databases, and it is sufficient that the binary be accessible in the activated `conda` environment. Unless you want to download and compile guidescan yourself, the easiest option is to install it from `bioconda`. The command that is likely to work for most platforms is:
     ```
     conda install -c conda-forge -c bioconda guidescan
     ```
