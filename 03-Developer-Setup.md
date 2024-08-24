@@ -62,7 +62,7 @@
 
 ## Running the web application
 
-The [guidescan.com](guidescan.com) website is made up of two parts - a [Flask](https://flask.palletsprojects.com/en/3.0.x/) component which is the main web application, and a [Celery](https://docs.celeryq.dev/) task management component which handles long-running requests on the website. To start both of these, open up two terminal windows, and run the following commands:
+The [guidescan.com](https://guidescan.com) website is made up of two parts - a [Flask](https://flask.palletsprojects.com/en/3.0.x/) component which is the main web application, and a [Celery](https://docs.celeryq.dev/) task management component which handles long-running requests on the website. To start both of these, open up two terminal windows, and run the following commands:
 
     --- Terminal 1 ---
     conda activate guidescan
