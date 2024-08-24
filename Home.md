@@ -1,15 +1,15 @@
 ### Table of Contents
 
 - [Developer Setup](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup)
-	- [Prerequisites](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#prerequisites)
-	- [Installation](https://github.com/pritykinlab/guidescanpy/wiki/03-Developer-Setup#installation)
-	- [Generate sample data](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#generate-sample-data)
-	- [Running the web application](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#running-the-web-application)
-	- [Contributing to guidescanpy](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#contributing-to-guidescanpy)
+  - [Prerequisites](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#prerequisites)
+  - [Installation](https://github.com/pritykinlab/guidescanpy/wiki/03-Developer-Setup#installation)
+  - [Generate sample data](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#generate-sample-data)
+  - [Running the web application](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#running-the-web-application)
+  - [Contributing to guidescanpy](https://github.com/pritykinlab/guidescanpy/wiki/01-Developer-Setup#contributing-to-guidescanpy)
 
 - [Generating Data](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data)
-  	- [Run Snakemake workflow](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#run-snakemake-workflow)
-        - [Downloading pre-generated data](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#downloading-pre-generated-data)
+  - [Run Snakemake workflow](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#run-snakemake-workflow)
+  - [Downloading pre-generated data](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#downloading-pre-generated-data)
 
 - [Running Guidescan in Docker](https://github.com/pritykinlab/guidescanpy/wiki/03-Running-Guidescan-in-Docker)
   	- [Prerequisites](https://github.com/pritykinlab/guidescanpy/wiki/01-Running-Guidescan-in-Docker#prerequisites)
