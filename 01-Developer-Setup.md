@@ -53,16 +53,43 @@
    - BAM files that store on-target and off-target information for an organism + enzyme combination. For example, the `sacCer3` organism + the `cas9` enzyme combination will make up a single `.bam` file.
    - *Index* files that allow `guidescan` to quickly search an organism's genomic sequence. For example, the `sacCer3` organism's sequence will have a single index (each index is made up of 3 files, as we'll see shortly).
 
-   To generate sample data for `sacCer3/cas9`, repeat the step we ran in (6) above, but with a couple of minor variations:
+   To generate sample data for `sacCer3/cas9`, repeat the step we ran in (6) above, but with minor variations:
 
     cd docker/snakemake
     snakemake -F --cores 1 --use-conda --config enzymes="[\"cas9\"]" organisms="[\"sacCer3\"]"
 
-  **This step will likely take an hour or more**. (In the meantime, you might want to run `guidescan download` in a separate terminal and see how it works - this utility allows you to download indices/bam files directly from our website without having to generate them yourself).
+  This step will use all the CPU cores on your machine, and **will likely take an hour or more**. For other organisms, including `hg38`, it will take substantially more time. If you're impatient, you can download pre-generated BAM and index files from our website. See [this link]() to see how.
 
-## Running the web application
+However you choose to generate the data, you will need to set two environment variables, which tell `guidescanpy` the location of the BAM files and index files. These are `GUIDESCAN_BAM_PATH` and `GUIDESCAN_INDEX_PATH` respectively.
 
-The [guidescan.com](https://guidescan.com) website is made up of two parts - a [Flask](https://flask.palletsprojects.com/en/3.0.x/) component which is the main web application, and a [Celery](https://docs.celeryq.dev/) task management component which handles long-running requests on the website. To start both of these, open up two terminal windows, and run the following commands:
+In the following example, we have downloaded the `sacCer3+cas9` BAM file in `databases/cas9`, and the `sacCer3` index files in `indices`.
+
+```
+$ pwd
+/home/joe/guidescan/data
+
+$ tree
+.
+├── databases
+│   └── cas9
+│       └── sacCer3.bam.sorted
+└── indices
+    ├── sacCer3.index.forward
+    ├── sacCer3.index.gs
+    └── sacCer3.index.reverse
+
+```
+
+Note the folder structure - the BAM file is stored in a sub-folder `<enzyme>` (`cas9` or `cpf1`) inside `databases`, and the index files are `<organism>.index.<extension>` inside `indices`. So we can set the 2 required environment variables as:
+
+```
+export GUIDESCAN_BAM_PATH=/home/joe/guidescan/data/databases
+export GUIDESCAN_INDEX_PATH=/home/joe/guidescan/data/indices
+```
+
+## Run the web application
+
+The [guidescan.com](https://guidescan.com) website is made up of two parts - a [Flask](https://flask.palletsprojects.com/en/3.0.x/) component which is the main web application, and a [Celery](https://docs.celeryq.dev/) task management component which handles long-running requests on the website. To start both of these, open up two terminal windows, and run the following commands. Both terminals need to have access to the environment variables we set above, so you may want to [set those environment variables](https://apple.stackexchange.com/questions/356441/how-to-add-permanent-environment-variable-in-zsh) in your user profile.
 
     --- Terminal 1 ---
     conda activate guidescan
@@ -72,28 +99,4 @@ The [guidescan.com](https://guidescan.com) website is made up of two parts - a [
     conda activate guidescan
     guidescan web
 
-Keep both terminals active while you're interacting with the web application.
-
-## Contributing to `guidescanpy`
-
-- Start a new branch
-```
-cd <path_to_guidescanpy>
-git checkout -b <your_awesome_branch_name>
-```
-
-- Install the [pre-commit](https://pre-commit.com/) hook. This will allow you to identify style/formatting/coding issues every time you commit your code. Pre-commit automatically formats the files in your repository according to certain standards, and/or warns you if certain best practices are not followed.
-```
-pre-commit install
-```
-
-- _Tweak/modify the code, make `guidescanpy` better!_ Send a PR towards the `main` branch.
-
-Our CI will automatically run the `pre-commit` and `pytest` steps for PRs towards the protected branches, so running these steps on your local installation will prevent surprises for you later.
-
----
-
-When you are done with the development, deactivate the `guidescan` environment and return to `(base)` by the following command:
-```
-conda deactivate
-```
+Keep both terminals active while you're interacting with the web application. If you generated/downloaded data only for `sacCer3`, you will obviously only be able to run queries for that organism.
