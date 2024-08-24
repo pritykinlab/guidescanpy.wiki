@@ -7,7 +7,12 @@ guidescanpy command [options] [arguments]
 ```
 guidescanpy web
 ```
-This command will start the Guidescanpy web application on localhost. The default port is 5001, with debug mode on. Port number and debug mode can be changed in [`/src/guidescanpy/__main__.py`](https://github.com/pritykinlab/guidescanpy/blob/main/src/guidescanpy/__main__.py).
+This command will start the Guidescanpy web application on localhost. The default port is 5001, with debug mode on.
+
+```
+guidescanpy worker
+```
+Most queries in the application take some time to execute, and we do not want the web application to become unresponsive during that time. This command will start a Guidescanpy "worker" (a [Celery](https://docs.celeryq.dev/) task), which processes any jobs that are submitted on the web application.
 
 ## Decode
 ```
@@ -101,13 +106,13 @@ This command will generate kmers from the given FASTA file, based on the specifi
 ```
 guidescanpy init-db
 ```
-This command serves to initialize the PostgreSQL database by creating five tables: `libraries`, `chromosomes`, `genes`, `exons`, and `essential_genes`, if they do not already exist.
+This command serves to initialize the database by creating five tables: `libraries`, `chromosomes`, `genes`, `exons`, and `essential_genes`, if they do not already exist. (The use of `--force` flag with this command will wipe out any existing data from these tables, so use with caution!).
 
 ## Add Organism
 ```
 guidescanpy add-organism [options] [arguments]
 ```
-This command will add all data of the given organism to the PostgreSQL database.
+This command will add all data of the given organism to the database.
 - **Positional arguments:**
 	- `organism`: Organism that needs to be added to the database.
 	- `gtf_gz`: The gtf.gz file for the organism. Commonly as `guidescanpy/docker/snakemake/data/raw/[organism].gtf.gz`
