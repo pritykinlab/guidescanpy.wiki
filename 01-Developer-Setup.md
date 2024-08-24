@@ -100,3 +100,27 @@ The [guidescan.com](https://guidescan.com) website is made up of two parts - a [
     guidescan web
 
 Keep both terminals active while you're interacting with the web application. If you generated/downloaded data only for `sacCer3`, you will obviously only be able to run queries for that organism.
+
+## Contributing to `guidescanpy`
+
+- Start a new branch
+```
+cd <path_to_guidescanpy>
+git checkout -b <your_awesome_branch_name>
+```
+
+- Install the [pre-commit](https://pre-commit.com/) hook. This will allow you to identify style/formatting/coding issues every time you commit your code. Pre-commit automatically formats the files in your repository according to certain standards, and/or warns you if certain best practices are not followed.
+```
+pre-commit install
+```
+
+- _Tweak/modify the code, make `guidescanpy` better!_ Send a PR towards the `main` branch.
+
+Our CI will automatically run the `pre-commit` and `pytest` steps for PRs towards the protected branches, so running these steps on your local installation will prevent surprises for you later.
+
+---
+
+When you are done with the development, deactivate the `guidescan` environment and return to `(base)` by the following command:
+```
+conda deactivate
+```
