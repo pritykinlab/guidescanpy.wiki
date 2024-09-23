@@ -61,14 +61,13 @@
    To generate sample data for `sacCer3/cas9`, repeat the step we ran in (6) above, but with minor variations:
 
     cd docker/snakemake
-    snakemake -F --cores 1 --use-conda --config enzymes="[\"cas9\"]" organisms="[\"sacCer3\"]"
+    snakemake --cores 1 --use-conda --config enzymes="[\"cas9\"]" organisms="[\"sacCer3\"]"
 
-    **Mac users on Apple Silicon (M1/M2/M3 CPUs):** *One of the steps in the workflow adds cutting-efficiency values to the generated databases, and uses Python 2.7 code supplied from a different Research Lab. You will want to set the environment variable `CONDA_SUBDIR` to `osx-64` to allow `conda` to use Rosetta 2 emulation for these steps.* In other words, the command you will want to run is:
-    ```
-    CONDA_SUBDIR=osx-64 snakemake -F --cores 1 --use-conda --config enzymes="[\"cas9\"]" organisms="[\"sacCer3\"]"
-    ```
+  **Mac users on Apple Silicon (M1/M2/M3 CPUs):** *One of the steps in the workflow adds cutting-efficiency values to the generated databases, and uses Python 2.7 code supplied from a different Research Lab. You will want to set the environment variable `CONDA_SUBDIR` to `osx-64` to allow `conda` to use Rosetta 2 emulation for these steps.* In other words, the command you will want to run is:
 
-  This step will use all the CPU cores on your machine, and **will likely take a couple of hours**. For other organisms, including `hg38`, it will take substantially more time. If you're impatient, you can download pre-generated BAM and index files from our website. See [this link](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#downloading-pre-generated-data) to see how.
+    CONDA_SUBDIR=osx-64 snakemake --cores 1 --use-conda --config enzymes="[\"cas9\"]" organisms="[\"sacCer3\"]"
+
+  This step **will likely take a couple of hours**. For other organisms, including `hg38`, it will take substantially more time. If you're impatient, you can download pre-generated BAM and index files from our website. See [this link](https://github.com/pritykinlab/guidescanpy/wiki/02-Generating-Data#downloading-pre-generated-data) to see how.
 
 However you choose to generate the data, you will need to set two environment variables, which tell `guidescanpy` the location of the BAM files and index files. These are `GUIDESCAN_BAM_PATH` and `GUIDESCAN_INDEX_PATH` respectively.
 
